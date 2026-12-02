@@ -1,72 +1,234 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ANSH TECH</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANSH TECH | Digital Solutions\</title>
 
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #101827;
-            color: white;
-            text-align: center;
-        }
+<style>
+\* {
+&#x20;   margin: 0;
+&#x20;   padding: 0;
+&#x20;   box-sizing: border-box;
+&#x20;   font-family: 'Segoe UI', sans-serif;
+&#x20;   scroll-behavior: smooth;
+}
 
-        header {
-            padding: 25px;
-            background: #080d18;
-            font-size: 28px;
-            font-weight: bold;
-        }
+body {
+&#x20;   background: #080610;
+&#x20;   color: white;
+}
 
-        section {
-            padding: 100px 20px;
-        }
+header {
+&#x20;   display: flex;
+&#x20;   justify-content: space-between;
+&#x20;   align-items: center;
+&#x20;   padding: 22px 8%;
+&#x20;   background: #100b1c;
+&#x20;   position: sticky;
+&#x20;   top: 0;
+&#x20;   z-index: 100;
+&#x20;   border-bottom: 1px solid #392052;
+}
 
-        h1 {
-            font-size: 50px;
-            color: #00d9ff;
-        }
+.logo {
+&#x20;   font-size: 27px;
+&#x20;   font-weight: bold;
+&#x20;   color: #bd75ff;
+&#x20;   letter-spacing: 2px;
+}
 
-        p {
-            font-size: 20px;
-        }
+nav a {
+&#x20;   color: white;
+&#x20;   text-decoration: none;
+&#x20;   margin-left: 25px;
+&#x20;   transition: .3s;
+}
 
-        button {
-            padding: 15px 30px;
-            background: #00d9ff;
-            border: none;
-            border-radius: 8px;
-            font-size: 18px;
-            cursor: pointer;
-        }
+nav a\:hover {
+&#x20;   color: #bd75ff;
+}
 
-        footer {
-            padding: 20px;
-            background: #080d18;
-        }
-    </style>
+.hero {
+&#x20;   min-height: 85vh;
+&#x20;   display: flex;
+&#x20;   flex-direction: column;
+&#x20;   justify-content: center;
+&#x20;   align-items: center;
+&#x20;   text-align: center;
+&#x20;   padding: 30px;
+&#x20;   background: radial-gradient(circle at center, #281044, #080610 65%);
+}
+
+.hero h1 {
+&#x20;   font-size: clamp(42px, 8vw, 75px);
+&#x20;   margin-bottom: 20px;
+}
+
+.hero h1 span {
+&#x20;   color: #bd75ff;
+}
+
+.hero p {
+&#x20;   color: #c7bdd5;
+&#x20;   font-size: 18px;
+&#x20;   max-width: 600px;
+&#x20;   line-height: 1.7;
+}
+
+.btn {
+&#x20;   display: inline-block;
+&#x20;   margin-top: 30px;
+&#x20;   padding: 14px 32px;
+&#x20;   background: #9b4dff;
+&#x20;   color: white;
+&#x20;   text-decoration: none;
+&#x20;   border-radius: 30px;
+&#x20;   transition: .3s;
+}
+
+.btn\:hover {
+&#x20;   background: #c18aff;
+&#x20;   transform: translateY(-4px);
+&#x20;   box-shadow: 0 0 25px #9b4dff;
+}
+
+section {
+&#x20;   padding: 85px 10%;
+&#x20;   text-align: center;
+}
+
+h2 {
+&#x20;   font-size: 35px;
+&#x20;   color: #bd75ff;
+&#x20;   margin-bottom: 25px;
+}
+
+.section-text {
+&#x20;   max-width: 750px;
+&#x20;   margin: auto;
+&#x20;   color: #c7bdd5;
+&#x20;   line-height: 1.8;
+}
+
+.services {
+&#x20;   display: grid;
+&#x20;   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+&#x20;   gap: 25px;
+&#x20;   margin-top: 40px;
+}
+
+.card {
+&#x20;   background: #151020;
+&#x20;   border: 1px solid #392052;
+&#x20;   padding: 35px 20px;
+&#x20;   border-radius: 15px;
+&#x20;   transition: .3s;
+}
+
+.card\:hover {
+&#x20;   transform: translateY(-8px);
+&#x20;   border-color: #bd75ff;
+&#x20;   box-shadow: 0 0 20px #6825a055;
+}
+
+.card h3 {
+&#x20;   color: #d2a2ff;
+&#x20;   margin-bottom: 15px;
+}
+
+.card p {
+&#x20;   color: #c7bdd5;
+&#x20;   line-height: 1.6;
+}
+
+.contact a {
+&#x20;   color: #bd75ff;
+}
+
+footer {
+&#x20;   background: #100b1c;
+&#x20;   padding: 25px;
+&#x20;   text-align: center;
+&#x20;   color: #a99bb8;
+&#x20;   border-top: 1px solid #392052;
+}
+
+@media(max-width: 650px) {
+&#x20;   header {
+&#x20;       flex-direction: column;
+&#x20;       gap: 18px;
+&#x20;   }
+
+&#x20;   nav a {
+&#x20;       margin: 0 7px;
+&#x20;       font-size: 14px;
+&#x20;   }
+
+&#x20;   section {
+&#x20;       padding: 65px 7%;
+&#x20;   }
+}
+</style>
+
 </head>
 
 <body>
 
-    <header>ANSH TECH</header>
+<header>
+&#x20;   <div class="logo">ANSH TECH.</div>
+&#x20;   <nav>
+&#x20;       <a href="#home">Home</a>
+&#x20;       <a href="#about">About</a>
+&#x20;       <a href="#services">Services</a>
+&#x20;       <a href="#contact">Contact</a>
+&#x20;   </nav>
+</header>
 
-    <section>
-        <h1>Welcome to ANSH TECH</h1>
+<div class="hero" id="home">
+&#x20;   <h1>Welcome to <span>ANSH TECH</span></h1>
+&#x20;   <p>Innovative Digital Solutions. Creative Ideas. Modern Technology.</p>
+&#x20;   <a href="#services" class="btn">Explore More</a>
+</div>
 
-        <p>We Create Modern Websites</p>
+<section id="about">
+&#x20;   <h2>About Us</h2>
+&#x20;   <p class="section-text">
+&#x20;       Welcome to ANSH TECH! We believe in creativity, innovation and technology.
+&#x20;       Our goal is to explore the digital world and create modern web experiences.
+&#x20;   </p>
+</section>
 
-        <button onclick="alert('Welcome to ANSH TECH!')">
-            Explore Now
-        </button>
-    </section>
+<section id="services">
+&#x20;   \<h2>Our Services\</h2>
 
-    <footer>
-        © 2026 ANSH TECH | All Rights Reserved
-    </footer>
+```
+<div class="services">
+    <div class="card">
+        <h3>🌐 Web Development</h3>
+        <p>Modern and responsive website experiences.</p>
+    </div>
+
+    <div class="card">
+        <h3>💻 Technology</h3>
+        <p>Exploring new technologies and digital solutions.</p>
+    </div>
+
+    <div class="card">
+        <h3>🎨 Creative Design</h3>
+        <p>Creative ideas with attractive modern designs.</p>
+    </div>
+</div>
+```
+
+</section>
+
+<section id="contact" class="contact">     \<h2>Contact Us\</h2>     \<p class="section-text">         Want to connect with ANSH TECH?         \<br>         Get in touch and let's explore technology together!     \</p> \</section>
+
+<footer>
+&#x20;   © 2026 ANSH TECH. All Rights Reserved.
+</footer>
 
 </body>
 </html>
